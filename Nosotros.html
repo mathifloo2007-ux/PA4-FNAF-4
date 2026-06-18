@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five nights at Freddy's</title>
+    <link rel="icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estiloGaleria.css">
+    <style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box
+    }
+    body{
+        background:#000;
+        color:#fff;
+        font-family:Arial,sans-serif
+    }
+    #contenedor{
+        display:grid;
+        grid-template-columns:3fr 1fr;grid-template-areas:"texto baner" "fotos baner";gap:20px;padding:32px;
+        max-width:1100px;
+        margin:0 auto;
+        align-items:stretch
+    }
+    .texto{
+        grid-area:texto;
+        padding:20px;
+        background:rgb(0, 0, 0);
+        border-left:4px solid #f5a306;
+        border-radius:12px
+    }
+    .texto h3{
+        margin-bottom:12px;
+        font-size:1.8rem
+    }
+    .texto p{
+        line-height:1.6;
+        font-size:1rem
+    }
+    .baner{
+        grid-area:baner;
+        align-self:stretch
+    }
+    .baner img{
+        width:100%;
+        height:100%;
+        display:block;
+        object-fit:cover;
+        border-radius:12px;
+    }
+    #derechos{
+        text-align:center;
+        padding:20px;
+        font-size:0.65rem;
+        color:rgba(255,255,255,0.35);
+        opacity:0.8;
+    }
+    </style>
+</head>
+<body>
+    <figure id="logo">
+        <img src="IMG/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ed2b407525721569f32872bd44115bace4a4b441a900013d695b9cf9a8bc1d2b5280db11c91f9217baf4560fb79532862.jfif" alt="Imagen de Five Nights at Freddy's">
+    </figure>
+    <header id="menu">
+        <nav>
+            <ul>
+                <li><i class="fa-solid fa-house" style="color: #ffffff;"></i><a href="indexA.html">Inicio</a></li>
+                <li><i class="fa-solid fa-users" style="color: #ffffff;"></i><a href="Nosotros.html">Nosotros</a></li>
+                <li><i class="fa-solid fa-blog" style="color: #ffffff;"></i><a href="indexInicio.html">Blog</a></li>
+                <li><i class="fa-solid fa-images" style="color: #ffffff;"></i><a href="indexgaleria.html">Galeria</a></li>
+                <li><i class="fa-solid fa-video" style="color: #ffffff;"></i><a href="indexVideos.html">Videos</a></li>
+                <li><i class="fa-solid fa-phone" style="color: #ffffff;"></i><a href="Contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contenedor">
+        <div class="texto"> 
+            <h3>
+            🌙 Bienvenidos a la pagina de Five nights at Fredy's 4 
+            </h3>
+            <p>El rincón donde las pesadillas cobran vida.¡Hola, guardián... o mejor dicho, pequeño soñador! Si estás aquí, es porque sabes perfectamente que el verdadero terror no se esconde en una pizzería ruidosa, sino en los pasillos oscuros de nuestra propia casa a las 4:00 AM.
+            Esta pagina de Five Nights at Freddy's 4 es un espacio creado por y para fanáticos de este juego, considerado por muchos el capítulo más terrorífico, tenso y enigmático de la saga creada por Scott Cawthon.
+            </p>
+            <h3>¿Qué encontrarás aquí?</h3>
+            <p>Teorías y Lore Profundo: Analizamos el misterio de la Mordida del '83, la identidad del Crying Child (el niño llorón), el contenido de la infame caja cerrada y la línea temporal de la historia.
+            Guías de Supervivencia: Estrategias paso a paso para superar las noches más difíciles, dominar el modo 20/20/20/20 y esquivar a Nightmare, Nightmare Fredbear y el resto de los animatrónicos Nightmare.
+            Secretos y Easter Eggs: Desde las flores y los medicamentos al lado de la cama hasta los secretos ocultos en los minijuegos estilo 8-bits.
+            Comunidad y Arte: Un espacio seguro (¡a menos que aparezca Plushtrap!) para compartir fanarts, cosplays, debates y las mejores reacciones de la comunidad.
+        </p>
+        </div>
+        <div class="baner">
+            <img src="IMG/Nightmare Freddy.jfif" alt="Imagen cool">
+        </div>
+    </main>
+    <div id="derechos">
+        <p>© 2024 Five Nights at Freddy's. Todos los derechos reservados.</p>
+    </div>
+    <footer>
+        <div id="redes">
+        <div><a href="https://www.instagram.com/fnafnews1/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);"></i></a></div>
+        <div><a href="https://www.youtube.com/@animdude" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" style="color: rgb(255, 255, 255);"></i></a></div>
+        </div>
+    </footer>
+</body>
+</html>

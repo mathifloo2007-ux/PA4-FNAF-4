@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Nights at Freddy's</title>
+    <link rel="icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>*{
+    margin: 0;
+    padding: 0;
+    background-image: url('IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    --color1: #ffffff;
+    --color2: #f5a306;
+    }
+    body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    color: var(--color1);
+    }
+    #titulo{
+    font-size: 30px;
+    }
+    #contenido{
+    font-size: 20px;
+    margin: 20px 80px;
+    }
+    #menu ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    }
+    #menu li{
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    transform-origin: center;
+    cursor: pointer;
+    }
+    #menu ul li:hover{
+    transform: scale(1.2);
+    text-decoration: none;
+    }
+    #menu ul li a{
+    text-decoration: none;
+    color: var(--color2);
+    }
+    #redes{
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    }
+    </style>
+</head>
+<body>
+    <audio src="musica/Five Nights at Freddy's 2 Song - The Living Tombstone (FNAF2) [gk-aCL6eyGc].mp3" autoplay loop volume="0.6" preload="auto"></audio>
+    <div id="titulo"><h1>Five Nights at Freddy's 4</h1></div>
+    <div id="contenido">
+        <p>¡Bienvenido a la página oficial de Five Nights at Freddy's 4! Aquí encontrarás toda la información sobre el juego, personajes, y mucho más.</p>
+    </div>
+    <div id="menu">
+        <ul>
+            <li><i class="fa-solid fa-house" style="color: rgb(255, 255, 255);"></i><a href="indexA.html">Inicio</a></li>
+            <li><i class="fa-solid fa-users" style="color:rgb(255, 255, 255)"></i><a href="Nosotros.html">Nosotros</a></li>
+            <li><i class="fa-solid fa-blog" style="color: rgb(255, 255, 255);"></i><a href="indexInicio.html">Blog</a></li>
+            <li><i class="fa-solid fa-images" style="color: rgb(255, 255, 255);"></i><a href="indexgaleria.html">Galería</a></li>
+            <li><i class="fa-solid fa-video" style="color: rgb(255, 255, 255);"></i><a href="indexVideos.html">Videos</a></li>
+                <li><i class="fa-solid fa-phone" style="color: #ffffff;"></i><a href="Contactos.html">Contactos</a></li>
+        </ul>
+    </div>
+    <div id="redes">
+        <div><a href="https://www.instagram.com/fnafnews1/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);"></i></a></div>
+        <div><a href="https://www.youtube.com/@animdude" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" style="color: rgb(255, 255, 255);"></i></a></div>
+    </div>
+</body>
+</html>
